@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Pendaftaran Seminar Online</title>
+</head>
+<body>
+	<h1>Pendaftaran Seminar Online</h1>
+	<h2>Langkah 3 dari 3</h2>
+
+	<form>
+		<fieldset> <legend>Preferensi Peserta</legend><br>
+			<label for="topik">Topik yang diminati:</label><br>
+			<input type="checkbox" id="html" name="html">
+			<label for="html">HTML</label>
+			<input type="checkbox" id="css" name="css">
+			<label for="css">CSS</label>
+			<input type="checkbox" id="js" name="js">
+			<label for="js">JavaScript</label>
+			<input type="checkbox" id="php" name="php">
+			<label for="php">PHP</label>
+			<input type="checkbox" id="laravel" name="laravel">
+			<label for="laravel">Laraveel</label><br><br>
+			
+			<label for="info">Sumber Informasi</label><br>
+			<select id="info" name="info">
+				<option value="pilih">- - - Pilih - - -</option>
+				<option value="ig">Instagram</option>
+				<option value="fb">Facebook</option>
+				<option value="web">Website</option>
+				<option value="teman">Teman</option>
+				<option value="wa">WhatsApp</option>
+			</select><br><br>
+			
+			<label for="pesan">Pesan / Catatan Anda</label><br>
+			<textarea name="message" placeholder="Tuliskan pesan Anda...." rows="6" cols="55"></textarea><br><br>
+		</fieldset>
+		<br>
+
+		<form>
+			<fieldset> <legend>Konfirmasi</legend><br>
+				<input type="checkbox" id="setuju" name="setuju">
+				<label for="setuju">Saya menyetujui seluruh syarat dan ketentuan.</label>
+				<br><br>
+			</fieldset><br>
+			<input type="reset" value="Reset">
+			<input type="submit" value="Submit">
+		</form><br>
+		<form action="halaman2.html">
+				<button type="submit"> Sebelumnya </button>
+		</form>
+	</form>
+</body>
+</html>

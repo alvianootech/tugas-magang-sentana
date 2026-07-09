@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Pendaftaran Seminar Online</title>
+</head>
+<body>
+	<h1>Pendaftaran Seminar Online</h1>
+	<h2>Langkah 2 dari 3</h2>
+	
+	<form>
+		<fieldset> <legend>Informasi Seminar</legend><br>
+			<label for="seminar">Pilih Seminar</label><br>
+			<select id="seminar" name="seminar">
+				<option value="pilih">- - - Pilih Seminar - - -</option>
+				<option value="html dasar">HTML Dasar</option>
+				<option value="css dasar">CSS Dasar</option>
+				<option value="javascript fundamental">JavaScript Fundamental</option>
+				<option value="php dasar">PHP Dasar</option>
+				<option value="laraavel">Laraavel</option>
+			</select><br><br>
+			
+			<label for="tseminar">Tanggal Seminar</label><br>
+			<input type="date" id="tseminar" name="tseminar"><br><br>
+			
+			<label for="sesi">Sesi</label><br>
+			<input type="radio" id="pagi" name="sesi" value="">
+			<label for="pagi">Pagi</label>
+			<input type="radio" id="siang" name="sesi" value="">
+			<label for="siang">Siang</label>
+			<input type="radio" id="malam" name="sesi" value="">
+			<label for="malam">Malam</label><br><br>
+			
+			<label for="metode">Metode Kehadiran</label><br>
+			<input type="radio" id="off" name="metode" value="">
+			<label for="off">Offline</label>
+			<input type="radio" id="on" name="metode" value="">
+			<label for="on">Online</label><br><br>
+			
+			<label for="file">Upload Bukti Pembayaran</label><br>
+			<input type="file" id="file" name="file">
+		</fieldset>
+	</form><br><br>
+	
+	<form action="halaman1.html">
+		<button type="submit">Sebelumnya</button>
+	</form>
+	
+	<form action="halaman3.html">
+		<button type="submit">Selanjutnya >></button>
+	</form>
+</body>
+</html>
